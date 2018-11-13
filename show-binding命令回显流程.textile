@@ -1,5 +1,5 @@
 show binding命令回显流程：
-1.编辑xml文件，生成ldp_vty_cmds.c
+1.编辑xml文件，使用tools/xml2cli.pl工具生成ldp_vty_cmds.c
     设置了命令行的命令层级，回调函数，回调函数在ldp_vty_exec.c中
 2.命令会执行ldp_vty_exec.c中的函数
     函数会建立起和ldp的连接，并发送一个IMSG_CTL_SHOW_LIB的消息到ldpd
