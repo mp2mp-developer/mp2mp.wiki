@@ -1,0 +1,4 @@
+map中的type就是fec element的type,p2p的设置了两种，MAP_TYPE_WILDCARD和MAP_TYPE_PREFIX，在ldp.h中定义
+mp2mp要加两个，mp2mp_upstream和mp2mp_downstream.
+#define MAP_TYPE_MP2MP_UP   0x07
+#define MAP_TYPE_MP2MP_DOWN 0x08
